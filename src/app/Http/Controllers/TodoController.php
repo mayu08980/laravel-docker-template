@@ -35,7 +35,7 @@ class TodoController extends Controller
 
     public function show($id)
     {
-        $todo = $this->todo->find($id);
+        $todo = $this->todo->find($id);;
         return view('todo.show', ['list' => $todo]);
     }
 
@@ -45,7 +45,7 @@ class TodoController extends Controller
         return view('todo.edit', ['list' => $todo]);
     }
 
-public function update(TodoRequest $request, $id)
+    public function update(TodoRequest $request, $id)
     {
         $inputs = $request->all();
         $todo = $this->todo->find($id);
@@ -54,7 +54,7 @@ public function update(TodoRequest $request, $id)
         return redirect()->route('todo.show', $todo->id);
     }
 
-public function delete($id)
+    public function delete($id)
     {
         $todo = $this->todo->find($id);
         $todo->delete();

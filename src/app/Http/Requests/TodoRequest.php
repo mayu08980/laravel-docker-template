@@ -29,13 +29,13 @@ class TodoRequest extends FormRequest
     }
 
     public function messages()
-{
-    return [
-        // 入力欄のname属性.ルール => メッセージ
-        'content.required' => 'ToDoが入力されていません。',
-        'content.max' => 'ToDoは :max 文字以内で入力してください。',
-    ];
-}
+    {
+        return [
+            // 入力欄のname属性.ルール => メッセージ
+            'content.required' => 'ToDoが入力されていません。',
+            'content.max' => 'ToDoは :max 文字以内で入力してください。',
+        ];
+    }
 
 }
 
